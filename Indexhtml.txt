@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2BTec.my - Professional Air Conditioning Installation, Repair & Maintenance in KL & Selangor">
+<title>2BTec.my | Aircon Services Kuala Lumpur & Selangor</title>
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+body { font-family: 'Segoe UI', system-ui, sans-serif; }
+.hero-bg {
+background-image: linear-gradient(rgba(11, 45, 77, 0.75), rgba(11, 45, 77, 0.75)),
+url('https://images.unsplash.com/photo-1581092160607-3b6e5c0b2d6d');
+background-size: cover;
+background-position: center;
+}
+.card-hover:hover {
+transform: translateY(-10px);
+box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+</style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+<!-- HEADER -->
+<header class="bg-[#0B2D4D] text-white sticky top-0 z-50 shadow-lg">
+<div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+<h1 class="text-2xl font-bold">2BTec.my</h1>
+
+<nav class="hidden md:flex space-x-8">
+<a href="#services" class="hover:text-orange-400 transition">Services</a>
+<a href="#offer" class="hover:text-orange-400 transition">Special Offer</a>
+<a href="#testimonials" class="hover:text-orange-400 transition">Reviews</a>
+<a href="#booking" class="hover:text-orange-400 transition">Book Now</a>
+</nav>
+
+<a href="https://wa.me/60182829289" class="bg-green-500 hover:bg-green-600 px-5 py-2 rounded-full font-medium flex items-center gap-2">
+<i class="fab fa-whatsapp"></i> WhatsApp
+</a>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="hero-bg h-screen flex items-center text-white">
+<div class="max-w-4xl mx-auto text-center px-6">
+<h2 class="text-5xl md:text-6xl font-bold mb-6">Cooling Your Home,<br>Comforting Your Life</h2>
+<p class="text-xl md:text-2xl mb-8">Professional Air Conditioning Services in KL & Selangor</p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center">
+<a href="#booking" class="bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-xl text-lg font-semibold transition">
+Book Service Now
+</a>
+<a href="https://wa.me/60182829289" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-xl text-lg font-semibold transition flex items-center justify-center gap-2">
+<i class="fab fa-whatsapp text-2xl"></i> Chat on WhatsApp
+</a>
+</div>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12 text-[#0B2D4D]">Our Services</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="card-hover bg-white border border-gray-100 rounded-2xl p-8 text-center transition-all">
+<i class="fas fa-snowflake text-5xl text-blue-600 mb-4"></i>
+<h3 class="text-xl font-semibold mb-2">Aircond Installation</h3>
+<p class="text-gray-600">New & Replacement with Free Package</p>
+</div>
+<div class="card-hover bg-white border border-gray-100 rounded-2xl p-8 text-center transition-all">
+<i class="fas fa-tools text-5xl text-orange-500 mb-4"></i>
+<h3 class="text-xl font-semibold mb-2">Repair & Servicing</h3>
+<p class="text-gray-600">Fast & Reliable Repair</p>
+</div>
+<div class="card-hover bg-white border border-gray-100 rounded-2xl p-8 text-center transition-all">
+<i class="fas fa-shower text-5xl text-cyan-600 mb-4"></i>
+<h3 class="text-xl font-semibold mb-2">Chemical Cleaning</h3>
+<p class="text-gray-600">Deep Cleaning & Maintenance</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- SPECIAL OFFER -->
+<section id="offer" class="py-20 bg-[#0B2D4D] text-white">
+<div class="max-w-4xl mx-auto text-center px-6">
+<h2 class="text-4xl font-bold mb-6">FREE Installation Package</h2>
+<div class="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
+<ul class="space-y-3 text-left">
+<li>✔ 5ft Copper Pipe</li>
+<li>✔ 5ft Wiring</li>
+<li>✔ 5ft Drain Pipe</li>
+</ul>
+<ul class="space-y-3 text-left">
+<li>✔ 3-Pin Plug</li>
+<li>✔ Outdoor Bracket</li>
+<li>✔ Installation Service</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials" class="py-20 bg-gray-50">
+<div class="max-w-7xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-12">What Our Customers Say</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<p class="italic">"Very professional and fast service. Highly recommended!"</p>
+<p class="mt-6 font-semibold">- Ahmad, Cheras</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<p class="italic">"Chemical wash was excellent. My aircon is like new again."</p>
+<p class="mt-6 font-semibold">- Siti, Petaling Jaya</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm">
+<p class="italic">"Best price and honest technician. Will use again."</p>
+<p class="mt-6 font-semibold">- Raj, Kuala Lumpur</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking" class="py-20 bg-white">
+<div class="max-w-2xl mx-auto px-6">
+<h2 class="text-4xl font-bold text-center mb-10">Book Your Service</h2>
+<form class="space-y-6">
+<input type="text" placeholder="Full Name" class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:border-orange-500">
+<input type="tel" placeholder="Phone Number" class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:border-orange-500">
+
+<select class="w-full p-4 border border-gray-300 rounded-xl focus:outline-none focus:border-orange-500">
+<option>Choose Service</option>
+<option>Aircond Installation</option>
+<option>Repair</option>
+<option>Chemical Wash</option>
+<option>Gas Top Up</option>
+</select>
+
+<div class="grid grid-cols-2 gap-4">
+<input type="date" class="p-4 border border-gray-300 rounded-xl">
+<input type="time" class="p-4 border border-gray-300 rounded-xl">
+</div>
+
+<textarea rows="4" placeholder="Describe your problem (optional)" class="w-full p-4 border border-gray-300 rounded-xl"></textarea>
+
+<button type="submit" class="w-full bg-[#0B2D4D] hover:bg-orange-600 text-white py-5 rounded-2xl text-lg font-semibold transition">
+Submit Booking Request
+</button>
+</form>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="bg-[#0B2D4D] text-white py-16">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h2 class="text-3xl font-bold mb-6">Contact Us</h2>
+<p class="text-2xl mb-4">📞 +60 18-282 9289</p>
+<p class="text-lg">Kuala Lumpur & Selangor Area</p>
+</div>
+</section>
+
+<footer class="bg-gray-900 text-white py-8 text-center">
+<p>© 2026 2BTec.my - Professional Air Conditioning Services</p>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a href="https://wa.me/60182829289" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition text-3xl z-50">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
